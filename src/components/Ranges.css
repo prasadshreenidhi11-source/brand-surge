@@ -1,0 +1,470 @@
+.ranges-section {
+  width: 100%;
+  padding: 20px 31px 90px;
+  background: #ffffff;
+}
+
+.ranges-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 17px;
+}
+
+/* =========================
+   CARD
+   ========================= */
+
+.range-card {
+  position: relative;
+  height: 765px;
+  overflow: hidden;
+  border-radius: 24px;
+  isolation: isolate;
+  cursor: pointer;
+  background: #eeeeee;
+}
+
+/* =========================
+   TOP CONTENT
+   ========================= */
+
+.range-content {
+  position: relative;
+  z-index: 3;
+
+  width: 100%;
+  padding: 30px 30px 0;
+
+  text-align: center;
+
+  color: #ffffff;
+}
+
+.range-content h2 {
+  margin: 0 0 12px;
+
+  color: #ffffff;
+
+  font-size: 32px;
+  line-height: 1.15;
+  font-weight: 700;
+
+  letter-spacing: -0.8px;
+}
+
+.range-content p {
+  max-width: 520px;
+
+  margin: 0 auto;
+
+  color: #ffffff;
+
+  font-size: 17px;
+  line-height: 1.55;
+  font-weight: 500;
+}
+
+.range-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  margin-top: 26px;
+  padding: 16px 30px;
+
+  color: #111111;
+  background: #ffffff;
+
+  border-radius: 6px;
+
+  font-size: 17px;
+  line-height: 1;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition:
+    transform 0.3s ease,
+    gap 0.3s ease;
+}
+
+.range-button span {
+  font-size: 21px;
+
+  transition: transform 0.3s ease;
+}
+
+.range-button:hover {
+  transform: translateY(-3px);
+}
+
+.range-button:hover span {
+  transform: translateX(4px);
+}
+
+/* =========================
+   FULL CARD IMAGE
+   ========================= */
+
+.range-image-wrap {
+  position: absolute;
+  z-index: 1;
+
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  overflow: hidden;
+}
+
+.range-image {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  transition:
+    transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.range-card:hover .range-image {
+  transform: scale(1.05);
+}
+
+/* =========================
+   IMAGE DARK / COLOR OVERLAY
+   ========================= */
+
+.range-card::after {
+  content: "";
+
+  position: absolute;
+  z-index: 2;
+
+  inset: 0;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.08) 0%,
+      rgba(0, 0, 0, 0.02) 35%,
+      rgba(0, 0, 0, 0.12) 100%
+    );
+
+  pointer-events: none;
+}
+
+/* =========================
+   HOVER PANEL
+   ========================= */
+
+.range-hover {
+  position: absolute;
+  z-index: 5;
+
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  min-height: 255px;
+
+  padding: 27px 29px 25px;
+
+  color: #ffffff;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(108, 64, 201, 0.91) 0%,
+      rgba(104, 65, 198, 0.97) 100%
+    );
+
+  transform: translateY(100%);
+
+  transition:
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.range-card:hover .range-hover {
+  transform: translateY(0);
+}
+
+/* =========================
+   HOVER BUTTON
+   ========================= */
+
+.range-hover-button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  width: 100%;
+
+  padding-bottom: 18px;
+
+  color: #ffffff;
+
+  font-size: 18px;
+  line-height: 1.2;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+.range-hover-button span {
+  font-size: 21px;
+
+  transition: transform 0.3s ease;
+}
+
+.range-hover-button:hover span {
+  transform: translateX(5px);
+}
+
+/* =========================
+   HOVER LINKS
+   ========================= */
+
+.range-links {
+  display: flex;
+  flex-direction: column;
+
+  gap: 11px;
+
+  padding-top: 17px;
+}
+
+.range-links a {
+  color: #ffffff;
+
+  font-size: 16px;
+  line-height: 1.25;
+  font-weight: 500;
+
+  text-decoration: none;
+
+  opacity: 0;
+
+  transform: translateY(8px);
+
+  transition:
+    opacity 0.35s ease,
+    transform 0.35s ease;
+}
+
+.range-card:hover .range-links a {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.range-card:hover .range-links a:nth-child(1) {
+  transition-delay: 0.08s;
+}
+
+.range-card:hover .range-links a:nth-child(2) {
+  transition-delay: 0.13s;
+}
+
+.range-card:hover .range-links a:nth-child(3) {
+  transition-delay: 0.18s;
+}
+
+.range-card:hover .range-links a:nth-child(4) {
+  transition-delay: 0.23s;
+}
+
+.range-links a:hover {
+  opacity: 0.7 !important;
+  transform: translateX(4px) !important;
+}
+
+/* =========================
+   TABLET
+   ========================= */
+
+@media (max-width: 1050px) {
+  .ranges-section {
+    padding: 20px 25px 75px;
+  }
+
+  .ranges-grid {
+    gap: 14px;
+  }
+
+  .range-card {
+    height: 650px;
+    border-radius: 21px;
+  }
+
+  .range-content {
+    padding: 27px 20px 0;
+  }
+
+  .range-content h2 {
+    font-size: 27px;
+  }
+
+  .range-content p {
+    font-size: 15px;
+  }
+
+  .range-button {
+    margin-top: 22px;
+    padding: 14px 23px;
+    font-size: 15px;
+  }
+
+  .range-hover {
+    min-height: 225px;
+    padding: 23px 22px;
+  }
+
+  .range-hover-button {
+    font-size: 16px;
+  }
+
+  .range-links {
+    gap: 9px;
+    padding-top: 15px;
+  }
+
+  .range-links a {
+    font-size: 14px;
+  }
+}
+
+/* =========================
+   MOBILE
+   ========================= */
+
+@media (max-width: 700px) {
+  .ranges-section {
+    padding: 10px 14px 60px;
+  }
+
+  .ranges-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .range-card {
+    height: 620px;
+    border-radius: 20px;
+  }
+
+  .range-content {
+    padding: 25px 20px 0;
+  }
+
+  .range-content h2 {
+    margin-bottom: 10px;
+
+    font-size: 27px;
+    line-height: 1.1;
+  }
+
+  .range-content p {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .range-button {
+    margin-top: 20px;
+
+    padding: 14px 23px;
+
+    font-size: 15px;
+  }
+
+  .range-image-wrap {
+    height: 100%;
+  }
+
+  /*
+    Mobile does not have reliable hover,
+    so the product links remain visible.
+  */
+
+  .range-hover {
+    min-height: 235px;
+
+    padding: 22px 21px 23px;
+
+    transform: translateY(0);
+  }
+
+  .range-links a {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .range-hover-button {
+    font-size: 16px;
+  }
+
+  .range-links {
+    gap: 9px;
+    padding-top: 15px;
+  }
+
+  .range-links a {
+    font-size: 14px;
+  }
+}
+
+/* =========================
+   SMALL MOBILE
+   ========================= */
+
+@media (max-width: 400px) {
+  .ranges-section {
+    padding: 5px 12px 50px;
+  }
+
+  .range-card {
+    height: 585px;
+    border-radius: 18px;
+  }
+
+  .range-content {
+    padding: 23px 17px 0;
+  }
+
+  .range-content h2 {
+    font-size: 24px;
+  }
+
+  .range-content p {
+    font-size: 14px;
+  }
+
+  .range-button {
+    padding: 13px 20px;
+    font-size: 14px;
+  }
+
+  .range-hover {
+    min-height: 220px;
+    padding: 20px 18px;
+  }
+
+  .range-hover-button {
+    font-size: 15px;
+  }
+
+  .range-links {
+    gap: 8px;
+  }
+
+  .range-links a {
+    font-size: 13px;
+  }
+}

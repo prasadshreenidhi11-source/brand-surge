@@ -1,0 +1,690 @@
+/* =========================================
+   BRAND SURGE HEADER
+========================================= */
+
+.site-header {
+  width: 100%;
+  background: #ffffff;
+  position: relative;
+  z-index: 1000;
+}
+
+/* =========================================
+   PURPLE MAIN HEADER
+========================================= */
+
+.header-main {
+  width: 100%;
+  height: 98px;
+  padding: 0 26px;
+
+  display: flex;
+  align-items: center;
+
+  background: #6b46c1;
+  color: #ffffff;
+
+  gap: 30px;
+}
+
+/* =========================================
+   LOGO
+========================================= */
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.brand-logo img {
+  width: 265px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* =========================================
+   QUICK LINKS
+========================================= */
+
+.quick-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-left: 95px;
+}
+
+.quick-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #ffffff;
+  text-decoration: none;
+
+  font-size: 16px;
+  font-weight: 500;
+
+  white-space: nowrap;
+}
+
+.quick-icon {
+  width: 28px;
+  height: 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 5px;
+
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.eco-icon {
+  background: #4caf50;
+}
+
+.express-icon {
+  background: #54a9ed;
+  font-size: 19px;
+}
+
+.premium-icon {
+  background: #63b0ee;
+  font-size: 25px;
+}
+
+/* =========================================
+   PHONE
+========================================= */
+
+.phone-number {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  color: #ffffff;
+  text-decoration: none;
+
+  font-size: 16px;
+  font-weight: 500;
+
+  white-space: nowrap;
+  margin-left: 15px;
+}
+
+.phone-icon {
+  font-size: 25px;
+  transform: rotate(-35deg);
+}
+
+/* =========================================
+   SEARCH
+========================================= */
+
+.header-search {
+  height: 54px;
+  width: 325px;
+
+  margin-left: auto;
+
+  display: flex;
+  align-items: center;
+
+  background: #ffffff;
+  border-radius: 4px;
+
+  overflow: hidden;
+}
+
+.header-search input {
+  flex: 1;
+
+  height: 100%;
+  padding: 0 18px;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: #222222;
+  font-size: 14px;
+}
+
+.header-search input::placeholder {
+  color: #333333;
+}
+
+.header-search button {
+  width: 58px;
+  height: 100%;
+
+  border: none;
+  background: transparent;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+}
+
+/* SEARCH ICON */
+
+.search-icon {
+  width: 19px;
+  height: 19px;
+
+  border: 2px solid #6b46c1;
+  border-radius: 50%;
+
+  position: relative;
+}
+
+.search-icon::after {
+  content: "";
+
+  width: 8px;
+  height: 2px;
+
+  background: #6b46c1;
+
+  position: absolute;
+
+  right: -6px;
+  bottom: -3px;
+
+  transform: rotate(48deg);
+}
+
+/* =========================================
+   ACCOUNT
+========================================= */
+
+.account-button {
+  width: 105px;
+  height: 65px;
+
+  border: none;
+  border-left: 1px solid rgba(255, 255, 255, 0.2);
+
+  background: transparent;
+
+  color: #ffffff;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 4px;
+
+  cursor: pointer;
+}
+
+.account-button > span:last-child {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* ACCOUNT ICON */
+
+.account-icon {
+  width: 25px;
+  height: 28px;
+
+  position: relative;
+
+  display: block;
+}
+
+.account-head {
+  width: 11px;
+  height: 11px;
+
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+
+  position: absolute;
+  top: 0;
+  left: 7px;
+}
+
+.account-body {
+  width: 22px;
+  height: 11px;
+
+  border: 2px solid #ffffff;
+  border-radius: 14px 14px 0 0;
+
+  border-bottom: none;
+
+  position: absolute;
+  bottom: 0;
+  left: 1px;
+}
+
+/* =========================================
+   CART
+========================================= */
+
+.cart-button {
+  width: 54px;
+  height: 54px;
+
+  border: none;
+  border-radius: 4px;
+
+  background: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+}
+
+/* CART ICON */
+
+.cart-icon {
+  width: 24px;
+  height: 21px;
+
+  border: 2px solid #6b46c1;
+  border-top: none;
+
+  position: relative;
+}
+
+.cart-icon::before {
+  content: "";
+
+  width: 8px;
+  height: 7px;
+
+  border-left: 2px solid #6b46c1;
+  border-top: 2px solid #6b46c1;
+
+  position: absolute;
+
+  top: -6px;
+  left: 4px;
+
+  transform: skew(-20deg);
+}
+
+.cart-icon::after {
+  content: "•  •";
+
+  color: #6b46c1;
+
+  position: absolute;
+
+  bottom: -13px;
+  left: 1px;
+
+  font-size: 12px;
+  letter-spacing: 4px;
+}
+
+/* =========================================
+   DESKTOP NAVIGATION
+========================================= */
+
+.main-navigation {
+  width: 100%;
+  height: 66px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 28px;
+
+  background: #ffffff;
+
+  border-bottom: 1px solid #eeeeee;
+}
+
+.main-navigation a {
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  color: #111111;
+  text-decoration: none;
+
+  font-size: 16px;
+  font-weight: 400;
+
+  white-space: nowrap;
+}
+
+.main-navigation a:hover {
+  color: #6b46c1;
+}
+
+/* DOWN ARROW */
+
+.nav-arrow {
+  width: 0;
+  height: 0;
+
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-top: 6px solid #111111;
+}
+
+/* =========================================
+   MOBILE MENU BUTTON
+========================================= */
+
+.mobile-menu-btn {
+  display: none;
+
+  width: 38px;
+  height: 38px;
+
+  padding: 5px;
+
+  border: none;
+  background: transparent;
+
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+
+  cursor: pointer;
+}
+
+.mobile-menu-btn span {
+  width: 25px;
+  height: 2px;
+
+  background: #ffffff;
+
+  display: block;
+}
+
+/* =========================================
+   MOBILE NAVIGATION
+========================================= */
+
+.mobile-navigation {
+  position: fixed;
+
+  top: 0;
+  left: -100%;
+
+  width: min(360px, 88vw);
+  height: 100vh;
+
+  padding: 25px;
+
+  background: #ffffff;
+
+  z-index: 1200;
+
+  display: flex;
+  flex-direction: column;
+
+  overflow-y: auto;
+
+  transition: left 0.3s ease;
+}
+
+.mobile-navigation.open {
+  left: 0;
+}
+
+.mobile-navigation-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding-bottom: 20px;
+
+  margin-bottom: 5px;
+
+  border-bottom: 1px solid #eeeeee;
+}
+
+.mobile-navigation-header span {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.mobile-navigation-header button {
+  border: none;
+  background: transparent;
+
+  font-size: 30px;
+
+  cursor: pointer;
+}
+
+.mobile-navigation > a {
+  padding: 17px 0;
+
+  border-bottom: 1px solid #eeeeee;
+
+  color: #111111;
+
+  text-decoration: none;
+
+  font-size: 15px;
+}
+
+/* =========================================
+   OVERLAY
+========================================= */
+
+.mobile-overlay {
+  position: fixed;
+
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.35);
+
+  z-index: 1150;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1250px) {
+
+  .header-main {
+    gap: 18px;
+    padding: 0 20px;
+  }
+
+  .brand-logo img {
+    width: 220px;
+  }
+
+  .quick-links {
+    margin-left: 20px;
+    gap: 15px;
+  }
+
+  .quick-link {
+    font-size: 14px;
+  }
+
+  .phone-number {
+    font-size: 14px;
+  }
+
+  .header-search {
+    width: 280px;
+  }
+
+  .main-navigation {
+    gap: 20px;
+  }
+
+  .main-navigation a {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 900px) {
+
+  .header-main {
+    height: 78px;
+    padding: 0 18px;
+
+    gap: 12px;
+  }
+
+  .mobile-menu-btn {
+    display: flex;
+    flex-shrink: 0;
+  }
+
+  .brand-logo img {
+    width: 175px;
+  }
+
+  .quick-links,
+  .phone-number,
+  .header-search,
+  .account-button {
+    display: none;
+  }
+
+  .cart-button {
+    margin-left: auto;
+
+    width: 46px;
+    height: 46px;
+  }
+
+  .main-navigation {
+    display: none;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+  .header-main {
+    height: 70px;
+    padding: 0 12px;
+  }
+
+  .brand-logo img {
+    width: 145px;
+  }
+
+  .mobile-menu-btn {
+    width: 32px;
+  }
+
+  .mobile-menu-btn span {
+    width: 22px;
+  }
+
+  .cart-button {
+    width: 42px;
+    height: 42px;
+  }
+}
+/* =========================
+   LANGUAGE SELECTOR
+   ========================= */
+
+.language-selector {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-left: 14px;
+  padding: 7px 10px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  background: #fff;
+  transition: all 0.2s ease;
+}
+
+.language-selector:hover {
+  border-color: #6c3cff;
+  box-shadow: 0 3px 12px rgba(108, 60, 255, 0.1);
+}
+
+.language-icon {
+  font-size: 15px;
+  line-height: 1;
+}
+
+.language-selector select {
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #222;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0 18px 0 0;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: linear-gradient(45deg, transparent 50%, #555 50%),
+    linear-gradient(135deg, #555 50%, transparent 50%);
+  background-position:
+    calc(100% - 8px) 50%,
+    calc(100% - 4px) 50%;
+  background-size: 4px 4px, 4px 4px;
+  background-repeat: no-repeat;
+}
+
+.language-selector select option {
+  color: #222;
+  background: #fff;
+}
+
+
+/* =========================
+   MOBILE LANGUAGE SELECTOR
+   ========================= */
+
+.mobile-language-selector {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 20px;
+  padding: 13px 15px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.mobile-language-selector span {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.mobile-language-selector select {
+  border: none;
+  outline: none;
+  background: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  color: #222;
+  cursor: pointer;
+}

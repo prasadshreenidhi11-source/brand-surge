@@ -1,0 +1,192 @@
+.cta-section {
+  width: 100%;
+  padding: 110px 31px;
+  background: #6633ff;
+  color: #ffffff;
+}
+
+.cta-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* LABEL */
+
+.cta-label {
+  display: block;
+  margin-bottom: 20px;
+
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* HEADING */
+
+.cta-content h2 {
+  max-width: 900px;
+  margin: 0 auto 25px;
+
+  font-size: 62px;
+  line-height: 1.02;
+  font-weight: 700;
+  letter-spacing: -2.5px;
+}
+
+/* TEXT */
+
+.cta-content p {
+  max-width: 700px;
+  margin: 0 auto;
+
+  font-size: 18px;
+  line-height: 1.6;
+
+  color: rgba(255, 255, 255, 0.86);
+}
+
+/* BUTTONS */
+
+.cta-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+
+  margin-top: 35px;
+}
+
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  min-height: 54px;
+  padding: 0 24px;
+
+  border-radius: 2px;
+
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.cta-button span {
+  font-size: 20px;
+  transition: transform 0.25s ease;
+}
+
+.cta-button:hover {
+  transform: translateY(-3px);
+}
+
+.cta-button:hover span {
+  transform: translateX(4px);
+}
+
+/* PRIMARY */
+
+.cta-button-primary {
+  background: #ffffff;
+  color: #111111;
+}
+
+.cta-button-primary:hover {
+  background: #111111;
+  color: #ffffff;
+}
+
+/* SECONDARY */
+
+.cta-button-secondary {
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  color: #ffffff;
+  background: transparent;
+}
+
+.cta-button-secondary:hover {
+  background: #ffffff;
+  color: #111111;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .cta-section {
+    padding: 90px 24px;
+  }
+
+  .cta-content h2 {
+    font-size: 50px;
+  }
+
+  .cta-content p {
+    font-size: 16px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .cta-section {
+    padding: 70px 18px;
+  }
+
+  .cta-label {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+  }
+
+  .cta-content h2 {
+    font-size: 38px;
+    line-height: 1.06;
+    letter-spacing: -1.5px;
+    margin-bottom: 20px;
+  }
+
+  .cta-content p {
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  .cta-actions {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 28px;
+  }
+
+  .cta-button {
+    width: 100%;
+    max-width: 330px;
+    min-height: 50px;
+    font-size: 14px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 400px) {
+  .cta-section {
+    padding: 60px 14px;
+  }
+
+  .cta-content h2 {
+    font-size: 32px;
+  }
+
+  .cta-content p {
+    font-size: 13px;
+  }
+
+  .cta-button {
+    max-width: 100%;
+  }
+}

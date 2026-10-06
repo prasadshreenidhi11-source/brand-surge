@@ -1,0 +1,323 @@
+.inspo-section {
+  width: 100%;
+  padding: 90px 31px 100px;
+  background: #ffffff;
+}
+
+/* HEADER */
+
+.inspo-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 38px;
+}
+
+.inspo-header h2 {
+  margin: 0 0 12px;
+  font-size: 58px;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: -2.5px;
+  color: #111111;
+}
+
+.inspo-header p {
+  max-width: 620px;
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #666666;
+}
+
+.inspo-view-all {
+  flex-shrink: 0;
+  color: #111111;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid #111111;
+  padding-bottom: 4px;
+}
+
+/* SLIDER */
+
+.inspo-slider-wrap {
+  position: relative;
+  width: 100%;
+}
+
+.inspo-slider {
+  width: 100%;
+  display: flex;
+  gap: 22px;
+
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+
+  padding: 5px 2px 15px;
+}
+
+.inspo-slider::-webkit-scrollbar {
+  display: none;
+}
+
+/* CARD */
+
+.inspo-card {
+  flex: 0 0 calc((100% - 44px) / 3);
+  min-width: 300px;
+
+  background: #ffffff;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.inspo-card:hover {
+  transform: translateY(-5px);
+}
+
+/* IMAGE */
+
+.inspo-image-wrap {
+  width: 100%;
+  height: 360px;
+  overflow: hidden;
+  background: #eeeeee;
+}
+
+.inspo-image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  transition: transform 0.5s ease;
+}
+
+.inspo-card:hover .inspo-image-wrap img {
+  transform: scale(1.04);
+}
+
+/* CONTENT */
+
+.inspo-content {
+  padding: 22px 4px 5px;
+}
+
+.inspo-date {
+  display: block;
+  margin-bottom: 12px;
+
+  font-size: 13px;
+  font-weight: 600;
+  color: #777777;
+}
+
+.inspo-content h3 {
+  margin: 0;
+  max-width: 500px;
+
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+  color: #111111;
+}
+
+.inspo-read-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  margin-top: 20px;
+
+  color: #111111;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition:
+    color 0.25s ease,
+    gap 0.25s ease;
+}
+
+.inspo-read-more span {
+  font-size: 18px;
+}
+
+.inspo-read-more:hover {
+  color: #6d35ff;
+  gap: 12px;
+}
+
+/* ARROWS */
+
+.inspo-arrow {
+  position: absolute;
+  top: 180px;
+  z-index: 5;
+
+  width: 52px;
+  height: 52px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #ffffff;
+  color: #111111;
+
+  font-size: 24px;
+  cursor: pointer;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.inspo-arrow:hover {
+  background: #6d35ff;
+  color: #ffffff;
+  transform: scale(1.05);
+}
+
+.inspo-arrow-left {
+  left: -18px;
+}
+
+.inspo-arrow-right {
+  right: -18px;
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+  .inspo-section {
+    padding: 75px 24px 85px;
+  }
+
+  .inspo-header h2 {
+    font-size: 48px;
+  }
+
+  .inspo-header p {
+    font-size: 16px;
+  }
+
+  .inspo-card {
+    flex: 0 0 calc((100% - 22px) / 2);
+  }
+
+  .inspo-image-wrap {
+    height: 330px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .inspo-section {
+    padding: 60px 18px 70px;
+  }
+
+  .inspo-header {
+    display: block;
+    margin-bottom: 28px;
+  }
+
+  .inspo-header h2 {
+    font-size: 38px;
+    letter-spacing: -1.5px;
+  }
+
+  .inspo-header p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .inspo-view-all {
+    display: inline-block;
+    margin-top: 18px;
+    font-size: 14px;
+  }
+
+  .inspo-slider {
+    gap: 14px;
+  }
+
+  .inspo-card {
+    flex: 0 0 86%;
+    min-width: 0;
+  }
+
+  .inspo-image-wrap {
+    height: 330px;
+  }
+
+  .inspo-content {
+    padding-top: 18px;
+  }
+
+  .inspo-date {
+    font-size: 12px;
+    margin-bottom: 9px;
+  }
+
+  .inspo-content h3 {
+    font-size: 20px;
+    line-height: 1.25;
+  }
+
+  .inspo-read-more {
+    margin-top: 16px;
+    font-size: 14px;
+  }
+
+  .inspo-arrow {
+    width: 42px;
+    height: 42px;
+
+    top: 165px;
+
+    font-size: 19px;
+  }
+
+  .inspo-arrow-left {
+    left: -9px;
+  }
+
+  .inspo-arrow-right {
+    right: -9px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 400px) {
+  .inspo-section {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .inspo-header h2 {
+    font-size: 32px;
+  }
+
+  .inspo-card {
+    flex: 0 0 90%;
+  }
+
+  .inspo-image-wrap {
+    height: 300px;
+  }
+}

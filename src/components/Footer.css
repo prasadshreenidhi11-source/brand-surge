@@ -1,0 +1,562 @@
+.footer {
+  width: 100%;
+  position: relative;
+  background: #ffffff;
+  color: #111111;
+}
+
+/* =========================================
+   MAIN FOOTER
+   ========================================= */
+
+.footer-main {
+  width: 100%;
+  padding: 70px 31px 75px;
+
+  display: grid;
+  grid-template-columns:
+    1.45fr
+    1fr
+    1fr
+    1fr
+    1fr
+    1.45fr;
+
+  gap: 45px;
+
+  border-top: 2px solid #65a7ff;
+}
+
+/* =========================================
+   BRAND COLUMN
+   ========================================= */
+
+.footer-brand-column {
+  min-width: 0;
+}
+
+.footer-logo {
+  width: 300px;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.footer-contact a,
+.footer-location {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+
+  color: #222222;
+  text-decoration: none;
+
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+.footer-contact svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  stroke-width: 2;
+}
+
+/* =========================================
+   SOCIAL
+   ========================================= */
+
+.footer-socials {
+  display: flex;
+  gap: 9px;
+  margin-top: 30px;
+}
+
+.footer-socials a {
+  width: 49px;
+  height: 49px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 2px solid #111111;
+  border-radius: 4px;
+
+  color: #111111;
+  text-decoration: none;
+
+  font-size: 24px;
+  font-weight: 700;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.footer-socials a:hover {
+  background: #111111;
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+/* =========================================
+   EARTH POSITIVE
+   ========================================= */
+
+.footer-earth {
+  width: 120px;
+  height: 120px;
+  margin-top: 30px;
+}
+
+.footer-earth img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* =========================================
+   COLUMNS
+   ========================================= */
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-column h3,
+.footer-newsletter h3 {
+  margin: 8px 0 27px;
+
+  font-size: 25px;
+  line-height: 1.1;
+  font-weight: 700;
+}
+
+.footer-column a {
+  margin-bottom: 17px;
+
+  color: #222222;
+  text-decoration: none;
+
+  font-size: 17px;
+  line-height: 1.35;
+
+  transition: color 0.2s ease;
+}
+
+.footer-column a:hover {
+  color: #6735cc;
+}
+
+/* =========================================
+   NEWSLETTER
+   ========================================= */
+
+.footer-newsletter p {
+  max-width: 400px;
+
+  margin: -5px 0 20px;
+
+  font-size: 17px;
+  line-height: 1.5;
+  color: #222222;
+}
+
+.footer-newsletter form {
+  width: 100%;
+  display: flex;
+}
+
+.footer-newsletter input {
+  width: 100%;
+  height: 58px;
+
+  padding: 0 20px;
+
+  border: 1px solid #d8d8d8;
+  border-right: none;
+
+  outline: none;
+
+  font-size: 16px;
+  color: #111111;
+}
+
+.footer-newsletter input:focus {
+  border-color: #6735cc;
+}
+
+.footer-newsletter button {
+  width: 58px;
+  height: 58px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+
+  background: #6735cc;
+  color: #ffffff;
+
+  cursor: pointer;
+
+  transition: background 0.25s ease;
+}
+
+.footer-newsletter button:hover {
+  background: #111111;
+}
+
+.footer-newsletter button svg {
+  width: 25px;
+}
+
+/* =========================================
+   APPA
+   ========================================= */
+
+.footer-appa {
+  width: 250px;
+  max-width: 100%;
+  margin-top: 30px;
+}
+
+.footer-appa img {
+  width: 100%;
+  height: auto;
+}
+
+/* =========================================
+   BOTTOM BLUE AREA
+   ========================================= */
+
+.footer-bottom {
+  min-height: 170px;
+
+  padding: 35px 31px;
+
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 30px;
+
+  background: #61a5f5;
+  color: #ffffff;
+}
+
+.footer-bottom-left {
+  font-size: 16px;
+}
+
+/* PAYMENT */
+
+.footer-payment-methods {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.payment-logo {
+  width: 45px;
+  height: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+}
+
+.payment-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* CREDITS */
+
+.footer-credits {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+
+  font-size: 16px;
+  text-align: right;
+}
+
+/* =========================================
+   BACK TO TOP
+   ========================================= */
+
+.footer-back-top {
+  position: absolute;
+
+  right: 40px;
+  bottom: 90px;
+
+  width: 52px;
+  height: 52px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #dddddd;
+  border-radius: 5px;
+
+  background: #ffffff;
+  color: #111111;
+
+  cursor: pointer;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.footer-back-top:hover {
+  background: #6735cc;
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+.footer-back-top svg {
+  width: 25px;
+}
+
+/* =========================================
+   TABLET
+   ========================================= */
+
+@media (max-width: 1200px) {
+  .footer-main {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px 35px;
+  }
+
+  .footer-brand-column {
+    grid-column: span 3;
+  }
+
+  .footer-logo {
+    width: 280px;
+  }
+
+  .footer-newsletter {
+    grid-column: span 2;
+  }
+
+  .footer-bottom {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-payment-methods {
+    justify-content: flex-end;
+  }
+
+  .footer-credits {
+    grid-column: span 2;
+    align-items: flex-end;
+  }
+}
+
+/* =========================================
+   MOBILE
+   ========================================= */
+
+@media (max-width: 700px) {
+  .footer-main {
+    padding: 55px 18px 60px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 42px;
+
+    border-top-width: 2px;
+  }
+
+  .footer-brand-column {
+    width: 100%;
+  }
+
+  .footer-logo {
+    width: 230px;
+    margin-bottom: 18px;
+  }
+
+  .footer-contact {
+    gap: 14px;
+  }
+
+  .footer-contact a,
+  .footer-location {
+    font-size: 14px;
+  }
+
+  .footer-socials {
+    margin-top: 24px;
+  }
+
+  .footer-socials a {
+    width: 43px;
+    height: 43px;
+    font-size: 20px;
+  }
+
+  .footer-earth {
+    width: 100px;
+    height: 100px;
+    margin-top: 25px;
+  }
+
+  .footer-column h3,
+  .footer-newsletter h3 {
+    margin: 0 0 20px;
+    font-size: 22px;
+  }
+
+  .footer-column a {
+    margin-bottom: 13px;
+    font-size: 15px;
+  }
+
+  .footer-newsletter {
+    width: 100%;
+  }
+
+  .footer-newsletter p {
+    font-size: 14px;
+    margin-bottom: 17px;
+  }
+
+  .footer-newsletter input {
+    height: 52px;
+    font-size: 14px;
+  }
+
+  .footer-newsletter button {
+    width: 52px;
+    height: 52px;
+  }
+
+  .footer-appa {
+    width: 220px;
+    margin-top: 25px;
+  }
+
+  /* BOTTOM */
+
+  .footer-bottom {
+    min-height: auto;
+
+    padding: 30px 18px 35px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 25px;
+
+    text-align: center;
+  }
+
+  .footer-bottom-left {
+    font-size: 14px;
+    order: 3;
+  }
+
+  .footer-payment-methods {
+    width: 100%;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    gap: 8px;
+
+    order: 1;
+  }
+
+  .payment-logo {
+    width: 42px;
+    height: 28px;
+  }
+
+  .footer-credits {
+    align-items: center;
+
+    font-size: 13px;
+    text-align: center;
+
+    order: 2;
+  }
+
+  .footer-back-top {
+    right: 18px;
+    bottom: 125px;
+
+    width: 43px;
+    height: 43px;
+  }
+
+  .footer-back-top svg {
+    width: 21px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+   ========================================= */
+
+@media (max-width: 400px) {
+  .footer-main {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .footer-logo {
+    width: 205px;
+  }
+
+  .footer-contact a,
+  .footer-location {
+    font-size: 13px;
+  }
+
+  .footer-column h3,
+  .footer-newsletter h3 {
+    font-size: 20px;
+  }
+
+  .footer-column a {
+    font-size: 14px;
+  }
+
+  .footer-newsletter p {
+    font-size: 13px;
+  }
+
+  .footer-bottom {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+}
