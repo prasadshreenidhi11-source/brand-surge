@@ -192,27 +192,49 @@ function Footer() {
 
           </div>
 
-          {/* SOCIAL */}
+          <div className="social-icons">
 
-          <div className="footer-socials">
+  <a
+    href="https://www.facebook.com/"
+    target="_blank"
+    rel="noreferrer"
+    className="social-icon"
+    aria-label="Facebook"
+  >
+    <i className="fa-brands fa-facebook-f"></i>
+  </a>
 
-            <a href="#" aria-label="Facebook">
-              f
-            </a>
+  <a
+    href="https://www.instagram.com/"
+    target="_blank"
+    rel="noreferrer"
+    className="social-icon"
+    aria-label="Instagram"
+  >
+    <i className="fa-brands fa-instagram"></i>
+  </a>
 
-            <a href="#" aria-label="Instagram">
-              ◎
-            </a>
+  <a
+    href="https://www.linkedin.com/"
+    target="_blank"
+    rel="noreferrer"
+    className="social-icon"
+    aria-label="LinkedIn"
+  >
+    <i className="fa-brands fa-linkedin-in"></i>
+  </a>
 
-            <a href="#" aria-label="LinkedIn">
-              in
-            </a>
+  <a
+    href="https://www.tiktok.com/"
+    target="_blank"
+    rel="noreferrer"
+    className="social-icon"
+    aria-label="TikTok"
+  >
+    <i className="fa-brands fa-tiktok"></i>
+  </a>
 
-            <a href="#" aria-label="TikTok">
-              ♪
-            </a>
-
-          </div>
+</div>
 
           {/* EARTH POSITIVE */}
 
