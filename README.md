@@ -1,17 +1,52 @@
-# React + Vite
+# Brand Surge: Promotional Merchandise Store
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> A storefront for branded merchandise, with accounts.
 
-Currently, two official plugins are available:
+![Stack](https://img.shields.io/badge/Built_with-React-61DAFB?style=for-the-badge)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Preview
 
-## React Compiler
+<img width="1877" height="981" alt="Brand Surge: Promotional Merchandise Store hero section" src="https://github.com/user-attachments/assets/fb346f61-0955-46c3-9471-bc13e88d0296" />
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## About
 
-## Expanding the ESLint configuration
+An e-commerce style home page with product ranges, plus sign up and password reset backed by a database.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-<img width="1877" height="981" alt="image" src="https://github.com/user-attachments/assets/fb346f61-0955-46c3-9471-bc13e88d0296" />
+## Features
+
+- Banner slider, categories, new arrivals and express range
+- Brands, custom merch, inspiration and FAQ sections
+- Sign up, login, forgot password and policies pages
+- Express API with PostgreSQL
+
+## Tech stack
+
+React · Vite · React Router · Express · PostgreSQL · Resend · Lucide icons
+
+## Run it locally
+
+Requires Node.js 20 or newer.
+
+```bash
+git clone https://github.com/prasadshreenidhi11-source/brand-surge.git
+cd brand-surge
+npm install
+node server/server.js   # API
+npm run dev             # website, in a second terminal
+```
+
+Then open http://localhost:5173.
+
+## Environment variables
+
+Create a `.env` file with:
+
+```ini
+DATABASE_URL=
+PORT=
+RESEND_API_KEY=
+```
+
+## Author
+
+**Shreenidhi Prasad** · [GitHub](https://github.com/prasadshreenidhi11-source)
